@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Prajwal S K</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #111;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    img {
+      width: 300px;
+      border-radius: 12px;
+      filter: blur(10px);
+      opacity: 0;
+      transform: scale(0.9);
+      animation: reveal 2s ease-out forwards;
+    }
+
+    @keyframes reveal {
+      0% {
+        opacity: 0;
+        filter: blur(10px);
+        transform: scale(0.9);
+      }
+      100% {
+        opacity: 1;
+        filter: blur(0);
+        transform: scale(1);
+      }
+    }
+  </style>
+</head>
+<body>
+  <img src="https://t4.ftcdn.net/jpg/02/72/11/69/240_F_272116993_U3spnwzRXqA3nBbIebCs5SdJtP20ILQc.jpg" alt="Prajwal's Image"/>
+</body>
+</html>

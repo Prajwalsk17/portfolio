@@ -1,0 +1,209 @@
+/* Base Reset */.main-heading {
+  text-align: center;
+  font-size: 2.8rem;
+  color: #93cdea;
+  margin-top: 40px;
+  animation: fadeInText 1.5s ease-in-out;
+}
+
+@keyframes fadeInText {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body, html {
+    height: 100%;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #41347b, #928dab);
+    color: #fff;
+  }
+  
+  /* Loader */
+  #loader {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+  }
+  
+  .logo {
+    width: 200px;
+    filter: blur(10px);
+    opacity: 0;
+    transform: scale(0.8);
+    animation: reveal 2s ease-out forwards;
+  }
+  
+  @keyframes reveal {
+    0% {
+      opacity: 0;
+      filter: blur(10px);
+      transform: scale(0.8);
+    }
+    100% {
+      opacity: 1;
+      filter: blur(0);
+      transform: scale(1);
+    }
+  }
+  
+  /* Hide content initially */
+  .hidden {
+    display: none;
+  }
+  
+  /* Profile Card */
+  .profile-card {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  }
+  
+  /* Header */
+  header {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  
+  nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 20px;
+  }
+  
+  nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 16px;
+    transition: background 0.3s, color 0.3s;
+  }
+  
+  nav ul li a:hover {
+    background: #8fc2e5;
+    border-radius: 6px;
+    color: #111;
+  }
+  
+  .hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+  }
+  
+  .hero h1 span {
+    color: #7ed4e3;
+  }
+  
+  .hero p {
+    font-size: 1.2rem;
+    color: #ddd;
+  }
+  
+  /* Section Styles */
+  section {
+    margin: 40px 0;
+  }
+  
+  h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: #ff6f61;
+  }
+  
+  p, ul {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #eee;
+  }
+  
+  /* Skills */
+  .skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  
+  .skill {
+    background: #ff6f61;
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+  }
+  
+  /* Projects */
+  .project ul {
+    list-style-type: disc;
+    padding-left: 20px;
+  }
+  
+  /* Form */
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  form input,
+  form textarea {
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    outline: none;
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+  }
+  
+  form textarea {
+    resize: vertical;
+    min-height: 100px;
+  }
+  
+  form button {
+    background: #ff6f61;
+    border: none;
+    padding: 12px 20px;
+    font-size: 1rem;
+    border-radius: 30px;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  form button:hover {
+    background: #6c423f;
+  }
+  
+  /* Footer */
+  footer {
+    text-align: center;
+    padding-top: 30px;
+    color: #aaa;
+    font-size: 0.9rem;
+  }
+  
